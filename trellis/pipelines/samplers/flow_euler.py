@@ -9,9 +9,6 @@ from .guidance_interval_mixin import GuidanceIntervalSamplerMixin
 import math
 from ...modules import sparse as sp
 import torch.nn.functional as F
-from trellis.representations.mesh.point_mesh_dist import point_to_face_only, point_mesh_face_distance, mean_nn_distance
-from .point_sdf_opt import sdf_zero_level_loss, trilinear_sdf_at_points, sdf_zero_level_l2, sample_sdf_with_idx_grid, sample_sdf_with_idx_grid_coarse_kernel
-import kaolin
 
 
 def _expand_t_like_x(t, x):
