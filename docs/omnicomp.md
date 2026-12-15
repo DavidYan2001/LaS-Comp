@@ -77,7 +77,6 @@ The full output directory defaults to `results/text_cond/omni_original_caption_r
 - This benchmark uses **GT-assisted normalization** for Redwood and Synthetic. Orient both clouds first. Redwood and YCB keep (x, y, z). Synthetic uses (x, z, y) except Glass, which uses (x, −z, y). For Redwood and Synthetic, subtract the GT bounding-box center from the partial and divide by the longest GT side. YCB uses the released coordinates directly. The model receives partial occupancy, its mask and text. The comparison target is the oriented GT. The original-caption rerun applied no inverse transform to the sampled prediction.
 - Voxelize the partial on a 64³ grid. Pool occupied cells in 4³ blocks for the 16³ mask. Sample 327,680 mesh surface points with Open3D, append the partial and downsample to 16,384 points by farthest point sampling.
 - CD averages the two directed mean Euclidean nearest-neighbor distances. EMD uses the approximate auction implementation with epsilon 0.005 and 50 iterations. Lower is better for both.
-- Each dataset contributes ten objects, three partial patterns and two partials per pattern. Report the full 180 cases first. The historical Table 4 logs cover 176 cases. Both partials for YCB 052 in Random Crop and Semantic Part lack historical measurements. Those four still run and contribute to the full benchmark. Within each pattern, average cases per dataset, then give Redwood, Synthetic and YCB equal weight. The historical subset has 60, 58 and 58 cases by pattern.
 
 ## Reference values
 
