@@ -1,0 +1,22 @@
+# Install after PyTorch 2.4.0+cu121. See scripts/install_omnicomp.sh for the CUDA extensions.
+numpy==2.0.1
+scipy==1.15.3
+scikit-image==0.25.2
+open3d==0.19.0
+plyfile==1.1.2
+easydict==1.13
+spconv-cu121==2.3.8
+cumm-cu121==0.7.11
+transformers==4.55.2
+tokenizers==0.21.4
+huggingface-hub==0.34.4
+safetensors==0.6.2
+tqdm==4.67.1
+einops==0.8.1
+ninja==1.13.0
+packaging==25.0
+psutil==7.1.0
+pybind11==3.0.0
+warp-lang==1.8.1
+usd-core==25.8
+kaolin @ https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-2.4.0_cu121/kaolin-0.18.0-cp310-cp310-linux_x86_64.whl#sha256=843901d2132a91a3ea6790ebd805a3ca1afa74a5373b2bab252ac629ba056410

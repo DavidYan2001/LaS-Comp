@@ -26,6 +26,8 @@
 
 ## ⚙️ Environment Setup
 
+For **Omni-Comp3D text evaluation (Table 4)**, use the [dedicated setup and reproduction guide](docs/omnicomp.md). It includes a smaller environment, pinned downloads and a one-case check. Skip the general setup below for this benchmark.
+
 This project is tested under the following environment:
 
 - **Python**: 3.10  
@@ -129,9 +131,15 @@ python run_lascomp_image_condition_single.py \
 To evaluate the model on the provided benchmarks, you can use the following scripts for different datasets.
 
 #### Omni-Comp3D
+
+Follow the [Omni-Comp3D guide](docs/omnicomp.md) to install dependencies and download the weights and data. Run from the repository root.
+
+```bash
+python run_lascomp_text_condition_omnicomp.py --dry-run
+CUDA_VISIBLE_DEVICES=0 python run_lascomp_text_condition_omnicomp.py
 ```
-python run_lascomp_text_condition_omnicomp.py
-```
+
+The default run uses the original 30 captions. It reports all 180 cases and the 176 cases with historical Table 4 measurements separately.
 
 #### Redwood and Synthetic
 ```
