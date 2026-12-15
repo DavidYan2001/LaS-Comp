@@ -86,15 +86,4 @@ Scores are CD / EMD × 100. The first row is transcribed from the paper. The oth
 | Source | Single Scan | Random Crop | Semantic Part |
 | --- | --- | --- | --- |
 | Paper, Table 4 | 2.21 / 3.15 | 2.60 / 3.31 | 3.30 / 3.68 |
-| Previous run, 176 cases | 2.2004 / 3.0890 | 2.4418 / 3.0201 | 3.3305 / 3.7706 |
 | Previous run, 180 cases | 2.2004 / 3.0890 | 2.4570 / 2.9864 | 3.3389 / 3.7293 |
-
-We checked the released entry point on three cases using CUDA 12.1 and an H200 NVL. These per-case values are useful for checking the installation.
-
-| Case ID | CD / EMD × 100 |
-| --- | --- |
-| `redwood_08310_single_scan_partial_0_rescale1` | 3.0838 / 2.1988 |
-| `synthetic_Guitar_random_crop_partial_0_rescale1` | 1.4499 / 1.7316 |
-| `ycb_003_semantic_part_partial_0_rescale1` | 1.1457 / 2.0730 |
-
-Run `python -m unittest discover -s tests -p 'test_omnicomp.py'` for CPU-only checks of case coverage, subset membership, units and aggregation.
