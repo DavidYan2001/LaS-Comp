@@ -38,13 +38,6 @@ The evaluation script also recognizes existing `ckpt/ckpt_text_xlarge/`, `ckpt/c
 
 To override detection, pass `--checkpoint`, `--image-checkpoint`, `--clip-checkpoint` and `--data-root` to the evaluation command as needed. Preserve the `ckpts/` subdirectories. The data root may contain the three `*_preprocessed` directories directly or inside `Omni-Comp3D/`.
 
-The full dry run reads the point clouds and checks that their preprocessed float32 coordinates match the reference run. It also checks local file paths. It skips GPU imports and inference. Expect these lines.
-
-```text
-Input SHA-256: a65923589586beebcce84be73146dd6dd641c6fc05bdda7caac983da7f609a25
-Selected 180 cases (176 in Table 4)
-```
-
 ## 3. Run inference and evaluation
 
 Start with one case. Add more `--case` flags to test multiple cases.
