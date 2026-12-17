@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+/ckpt/*
+!/ckpt/1
+/samples/*
+!/samples/1
+/results/

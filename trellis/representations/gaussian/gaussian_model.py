@@ -2,7 +2,6 @@ import torch
 import numpy as np
 from plyfile import PlyData, PlyElement
 from .general_utils import inverse_sigmoid, strip_symmetric, build_scaling_rotation
-import utils3d
 
 
 class Gaussian:
@@ -131,6 +130,7 @@ class Gaussian:
         rotation = (self._rotation + self.rots_bias[None, :]).detach().cpu().numpy()
         
         if transform is not None:
+            import utils3d
             transform = np.array(transform)
             xyz = np.matmul(xyz, transform.T)
             rotation = utils3d.numpy.quaternion_to_matrix(rotation)
@@ -181,6 +181,7 @@ class Gaussian:
             rots[:, idx] = np.asarray(plydata.elements[0][attr_name])
             
         if transform is not None:
+            import utils3d
             transform = np.array(transform)
             xyz = np.matmul(xyz, transform)
             rotation = utils3d.numpy.quaternion_to_matrix(rotation)

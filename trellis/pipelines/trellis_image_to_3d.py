@@ -6,7 +6,6 @@ import torch.nn.functional as F
 import numpy as np
 from torchvision import transforms
 from PIL import Image
-import rembg
 from .base import Pipeline
 from . import samplers
 from ..modules import sparse as sp
@@ -100,6 +99,7 @@ class TrellisImageTo3DPipeline(Pipeline):
             scale = min(1, 1024 / max_size)
             if scale < 1:
                 input = input.resize((int(input.width * scale), int(input.height * scale)), Image.Resampling.LANCZOS)
+            import rembg
             if getattr(self, 'rembg_session', None) is None:
                 self.rembg_session = rembg.new_session('u2net')
             output = rembg.remove(input, session=self.rembg_session)
