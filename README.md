@@ -139,8 +139,6 @@ python run_lascomp_text_condition_omnicomp.py --dry-run
 CUDA_VISIBLE_DEVICES=0 python run_lascomp_text_condition_omnicomp.py
 ```
 
-The default run uses the original 30 captions. It reports all 180 cases and the 176 cases with historical Table 4 measurements separately.
-
 #### Redwood and Synthetic
 ```
 python run_lascomp_image_condition.py
